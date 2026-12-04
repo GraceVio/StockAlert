@@ -403,15 +403,15 @@ date,ticker,score,entry,rsi,room,fall,trend,earn_block,mode,r5,r10,spy5,spy10,fe
 2026-11-20,SNEX,100,36.630,17.100,4.770,⚡ sharp fall -36% (5d),🔻 uptrend broke,False,fast,3.686,,6.250,,-1.993
 2026-11-20,UPST,100,15.660,24.200,4.070,⚡ sharp fall -20% (5d),〰️ sideways,False,fast,11.367,,6.250,,-0.447
 2026-11-20,HOOD,100,62.170,22.800,3.130,⚡ sharp fall -20% (5d),📉 downtrend,False,fast,11.485,,6.250,,-1.464
-2026-11-20,BY6.F,100,6.950,25.100,3.410,⚡ sharp fall -9% (5d),🔻 uptrend broke,False,fast,-0.201,,6.250,,-4.748
+2026-11-20,BY6.F,100,6.950,25.100,3.410,⚡ sharp fall -9% (5d),🔻 uptrend broke,False,fast,-0.201,-7.482,6.250,,-4.748
 2026-11-20,NFLX,94,56.730,27.500,3.540,⚡ sharp fall -9% (5d),📉 downtrend,False,fast,8.549,,6.250,,0.529
 2026-11-20,RGTI,94,7.160,27.500,3.700,⚡ sharp fall -26% (5d),〰️ sideways,False,fast,24.441,,6.250,,-4.050
 2026-11-20,SOFI,94,12.480,27.700,4.070,⚡ sharp fall -19% (5d),🔻 uptrend broke,False,fast,8.013,,6.250,,-4.247
 2026-11-20,TSM,92,318.710,28.300,3.220,⚡ sharp fall -20% (5d),📉 downtrend,False,fast,14.640,,6.250,,0.750
 2026-11-20,CRM,92,180.620,20.700,2.240,⚡ sharp fall -17% (5d),📉 downtrend,False,fast,7.164,,6.250,,0.587
-2026-11-20,RHM.DE,92,693.400,21.900,2.790,⚡ sharp fall -9% (5d),⚠️ uptrend losing steam,False,fast,14.090,,6.250,,0.087
-2026-11-20,VOW3.DE,83,62.620,28.900,2.330,,🔻 uptrend broke,False,fast,9.550,,6.250,,-1.597
-2026-11-20,MBG.DE,77,37.620,31.300,2.530,,🔻 uptrend broke,False,fast,3.535,,6.250,,-1.409
+2026-11-20,RHM.DE,92,693.400,21.900,2.790,⚡ sharp fall -9% (5d),⚠️ uptrend losing steam,False,fast,14.090,14.335,6.250,,0.087
+2026-11-20,VOW3.DE,83,62.620,28.900,2.330,,🔻 uptrend broke,False,fast,9.550,1.852,6.250,,-1.597
+2026-11-20,MBG.DE,77,37.620,31.300,2.530,,🔻 uptrend broke,False,fast,3.535,-0.811,6.250,,-1.409
 2026-11-23,CRML,100,3.085,24.700,3.600,⚡ sharp fall -26% (5d),〰️ sideways,False,fast,3.079,,2.320,,-14.100
 2026-11-23,RCAT,100,1.890,23.300,4.170,⚡ sharp fall -46% (5d),📉 downtrend,False,fast,33.333,,2.320,,-17.460
 2026-11-23,SNEX,100,39.490,24.900,4.170,⚡ sharp fall -30% (5d),🔻 uptrend broke,False,fast,-2.558,,2.320,,-9.091
@@ -503,3 +503,5 @@ date,ticker,score,entry,rsi,room,fall,trend,earn_block,mode,r5,r10,spy5,spy10,fe
 2026-12-03,MBG.DE,46,37.235,34.500,1.460,📉 big fall -13% (20d),📉 downtrend,False,fast,,,,,
 2026-12-03,CRML,45,3.330,34.900,1.250,📉 big fall -48% (20d),〰️ sideways,False,fast,,,,,
 2026-12-03,BAC,45,47.490,34.900,1.080,,📉 downtrend,False,fast,,,,,
+2026-12-04,BY6.F,86,6.430,27.500,2.660,📉 big fall -25% (20d),📉 downtrend,False,fast,,,,,
+2026-12-04,VOW3.DE,57,63.780,39.500,2.170,,📉 downtrend,False,fast,,,,,
