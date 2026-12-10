@@ -425,38 +425,38 @@ date,ticker,score,entry,rsi,room,fall,trend,earn_block,mode,r5,r10,spy5,spy10,fe
 2026-11-23,BY6.F,77,7.227,34.400,3.970,,🔻 uptrend broke,False,fast,-4.289,-10.198,,,-8.399
 2026-11-23,MBG.DE,77,37.625,31.300,2.800,,🔻 uptrend broke,False,fast,2.206,-0.292,,0.287,-1.422
 2026-11-23,HOOD,76,67.370,31.600,2.310,📉 big fall -27% (20d),📉 downtrend,False,fast,9.589,2.984,2.320,0.287,-9.069
-2026-11-24,RCAT,100,1.725,22.300,4.600,⚡ sharp fall -28% (5d),📉 downtrend,False,fast,44.058,,2.782,,-9.565
-2026-11-24,SNEX,100,38.150,23.800,4.560,⚡ sharp fall -31% (5d),🔻 uptrend broke,False,fast,3.093,,2.782,,-5.898
-2026-11-24,CRML,95,3.220,26.900,3.560,⚡ sharp fall -16% (5d),〰️ sideways,False,fast,10.404,,2.782,,-17.702
-2026-11-24,FCX,90,47.730,29.100,3.150,⚡ sharp fall -14% (5d),📉 downtrend,False,fast,10.696,,2.782,,-4.903
-2026-11-24,QBTS,90,6.740,29.100,3.620,⚡ sharp fall -17% (5d),📉 downtrend,False,fast,30.714,,2.782,,-9.866
-2026-11-24,COIN,86,102.350,27.300,2.800,⚡ sharp fall -11% (5d),📉 downtrend,False,fast,6.497,,2.782,,-7.298
-2026-11-24,BY6.F,84,7.041,31.600,4.040,📉 big fall -14% (20d),🔻 uptrend broke,False,fast,0.682,,,,-5.979
-2026-11-24,UPST,83,16.770,32.200,3.070,📉 big fall -29% (20d),〰️ sideways,False,fast,4.085,,2.782,,-7.036
-2026-11-24,RGTI,81,7.590,33.000,3.330,⚡ sharp fall -10% (5d),〰️ sideways,False,fast,28.722,,2.782,,-9.486
-2026-11-24,SOFI,81,12.860,32.800,3.380,⚡ sharp fall -10% (5d),🔻 uptrend broke,False,fast,7.737,,2.782,,-7.076
-2026-11-24,HOOD,79,65.650,30.400,2.570,📉 big fall -31% (20d),📉 downtrend,False,fast,14.631,,2.782,,-6.687
-2026-11-24,MBG.DE,79,37.360,30.200,2.760,,🔻 uptrend broke,False,fast,2.851,,,,0.281
-2026-11-24,IREN,77,12.950,31.100,2.380,⚡ sharp fall -18% (5d),📉 downtrend,False,fast,24.545,,2.782,,-12.409
-2026-11-24,RHM.DE,77,734.500,31.000,2.500,📉 big fall -28% (20d),⚠️ uptrend losing steam,False,fast,4.711,,,,-0.449
-2026-11-24,SDF.DE,74,12.110,32.700,2.090,,📉 downtrend,False,fast,0.661,,,,-1.817
+2026-11-24,RCAT,100,1.725,22.300,4.600,⚡ sharp fall -28% (5d),📉 downtrend,False,fast,44.058,25.217,2.782,0.831,-9.565
+2026-11-24,SNEX,100,38.150,23.800,4.560,⚡ sharp fall -31% (5d),🔻 uptrend broke,False,fast,3.093,-0.708,2.782,0.831,-5.898
+2026-11-24,CRML,95,3.220,26.900,3.560,⚡ sharp fall -16% (5d),〰️ sideways,False,fast,10.404,-19.720,2.782,0.831,-17.702
+2026-11-24,FCX,90,47.730,29.100,3.150,⚡ sharp fall -14% (5d),📉 downtrend,False,fast,10.696,12.906,2.782,0.831,-4.903
+2026-11-24,QBTS,90,6.740,29.100,3.620,⚡ sharp fall -17% (5d),📉 downtrend,False,fast,30.714,47.923,2.782,0.831,-9.866
+2026-11-24,COIN,86,102.350,27.300,2.800,⚡ sharp fall -11% (5d),📉 downtrend,False,fast,6.497,4.924,2.782,0.831,-7.298
+2026-11-24,BY6.F,84,7.041,31.600,4.040,📉 big fall -14% (20d),🔻 uptrend broke,False,fast,0.682,-8.763,,0.831,-5.979
+2026-11-24,UPST,83,16.770,32.200,3.070,📉 big fall -29% (20d),〰️ sideways,False,fast,4.085,2.982,2.782,0.831,-7.036
+2026-11-24,RGTI,81,7.590,33.000,3.330,⚡ sharp fall -10% (5d),〰️ sideways,False,fast,28.722,48.880,2.782,0.831,-9.486
+2026-11-24,SOFI,81,12.860,32.800,3.380,⚡ sharp fall -10% (5d),🔻 uptrend broke,False,fast,7.737,3.655,2.782,0.831,-7.076
+2026-11-24,HOOD,79,65.650,30.400,2.570,📉 big fall -31% (20d),📉 downtrend,False,fast,14.631,13.252,2.782,0.831,-6.687
+2026-11-24,MBG.DE,79,37.360,30.200,2.760,,🔻 uptrend broke,False,fast,2.851,-1.111,,0.831,0.281
+2026-11-24,IREN,77,12.950,31.100,2.380,⚡ sharp fall -18% (5d),📉 downtrend,False,fast,24.545,10.347,2.782,0.831,-12.409
+2026-11-24,RHM.DE,77,734.500,31.000,2.500,📉 big fall -28% (20d),⚠️ uptrend losing steam,False,fast,4.711,4.969,,0.831,-0.449
+2026-11-24,SDF.DE,74,12.110,32.700,2.090,,📉 downtrend,False,fast,0.661,1.239,,0.831,-1.817
 2026-11-25,CRML,100,2.840,24.700,3.850,⚡ sharp fall -23% (5d),〰️ sideways,False,fast,17.254,,3.149,,-2.641
 2026-11-25,RCAT,100,1.760,23.100,4.630,⚡ sharp fall -22% (5d),📉 downtrend,False,fast,45.455,,3.149,,-0.284
 2026-11-25,SNEX,100,36.230,22.200,5.030,⚡ sharp fall -33% (5d),〰️ sideways,False,fast,7.784,,3.149,,0.469
-2026-11-25,BY6.F,89,6.914,29.800,3.910,📉 big fall -14% (20d),🔻 uptrend broke,False,fast,-3.833,,,,-5.858
+2026-11-25,BY6.F,89,6.914,29.800,3.910,📉 big fall -14% (20d),🔻 uptrend broke,False,fast,-3.833,-8.866,,,-5.858
 2026-11-25,QBTS,85,7.000,31.400,3.130,⚡ sharp fall -9% (5d),📉 downtrend,False,fast,52.000,,3.149,,1.471
 2026-11-25,COIN,83,103.720,28.700,2.590,📉 big fall -36% (20d),📉 downtrend,False,fast,-6.113,,3.149,,-7.993
 2026-11-25,HOOD,79,65.780,30.600,2.570,📉 big fall -28% (20d),📉 downtrend,False,fast,11.280,,3.149,,-0.392
 2026-11-25,IREN,78,12.850,30.900,2.320,⚡ sharp fall -16% (5d),📉 downtrend,False,fast,26.848,,3.149,,-0.856
 2026-11-25,FCX,77,48.550,31.200,2.910,📉 big fall -27% (20d),📉 downtrend,False,fast,10.865,,3.149,,2.554
-2026-11-25,RHM.DE,77,735.800,31.300,2.060,📉 big fall -27% (20d),📉 downtrend,False,fast,4.526,,,,2.718
+2026-11-25,RHM.DE,77,735.800,31.300,2.060,📉 big fall -27% (20d),📉 downtrend,False,fast,4.526,7.312,,,2.718
 2026-11-25,RGTI,76,7.850,35.000,3.130,📉 big fall -37% (20d),〰️ sideways,False,fast,53.248,,3.149,,1.146
-2026-11-25,IFX.DE,74,40.895,32.500,2.380,⚡ sharp fall -17% (5d),📉 downtrend,False,fast,11.823,,,,3.570
+2026-11-25,IFX.DE,74,40.895,32.500,2.380,⚡ sharp fall -17% (5d),📉 downtrend,False,fast,11.823,13.033,,,3.570
 2026-11-25,NBIS,73,84.990,33.100,2.970,⚡ sharp fall -21% (5d),📉 downtrend,False,fast,35.134,,3.149,,-1.306
-2026-11-25,ASML.AS,69,1131.600,34.600,2.310,⚡ sharp fall -10% (5d),📉 downtrend,False,fast,6.716,,,,2.033
-2026-11-26,BY6.F,86,6.745,27.500,2.710,📉 big fall -13% (20d),🔻 uptrend broke,False,fast,-2.135,,,,-3.499
-2026-11-26,IFX.DE,65,42.355,36.300,2.140,⚡ sharp fall -14% (5d),📉 downtrend,False,fast,12.997,,,,1.499
-2026-11-26,ASML.AS,61,1168.200,38.000,2.060,⚡ sharp fall -9% (5d),📉 downtrend,False,fast,8.184,,,,0.976
+2026-11-25,ASML.AS,69,1131.600,34.600,2.310,⚡ sharp fall -10% (5d),📉 downtrend,False,fast,6.716,6.045,,,2.033
+2026-11-26,BY6.F,86,6.745,27.500,2.710,📉 big fall -13% (20d),🔻 uptrend broke,False,fast,-2.135,-4.166,,,-3.499
+2026-11-26,IFX.DE,65,42.355,36.300,2.140,⚡ sharp fall -14% (5d),📉 downtrend,False,fast,12.997,8.157,,,1.499
+2026-11-26,ASML.AS,61,1168.200,38.000,2.060,⚡ sharp fall -9% (5d),📉 downtrend,False,fast,8.184,2.311,,,0.976
 2026-11-27,RCAT,98,1.880,25.700,4.600,📉 big fall -63% (20d),📉 downtrend,False,fast,25.532,,-0.033,,-1.064
 2026-11-27,CRML,95,2.990,27.200,3.790,⚡ sharp fall -14% (5d),〰️ sideways,False,fast,0.334,,-0.033,,-3.010
 2026-11-27,SNEX,95,38.050,27.100,4.710,📉 big fall -31% (20d),〰️ sideways,False,fast,-2.444,,-0.033,,-4.231
@@ -480,28 +480,28 @@ date,ticker,score,entry,rsi,room,fall,trend,earn_block,mode,r5,r10,spy5,spy10,fe
 2026-11-30,GS,51,830.530,42.100,2.300,,📉 downtrend,False,fast,-3.495,,-1.607,,-3.645
 2026-11-30,NBIS,49,95.330,37.900,1.580,📉 big fall -38% (20d),📉 downtrend,False,fast,-1.699,,-1.607,,-2.664
 2026-11-30,INTU,49,270.540,29.700,0.340,📉 big fall -21% (20d),⚠️ uptrend losing steam,False,fast,1.194,,-1.607,,-2.739
-2026-12-01,MBG.DE,54,38.400,40.900,2.080,,〰️ sideways,False,fast,,,,,
-2026-12-01,SDF.DE,50,12.200,37.300,1.820,,📉 downtrend,False,fast,,,,,
-2026-12-02,SNEX,86,39.255,30.900,4.410,📉 big fall -30% (20d),〰️ sideways,False,fast,,,,,
-2026-12-02,SNDK,86,87.640,27.400,2.130,⚡ sharp fall -21% (5d),📉 downtrend,False,fast,,,,,
-2026-12-02,BY6.F,79,6.649,30.400,2.090,📉 big fall -20% (20d),〰️ sideways,False,fast,,,,,
-2026-12-02,NOW,69,89.680,29.500,1.630,📉 big fall -18% (20d),📉 downtrend,False,fast,,,,,
-2026-12-02,RCAT,61,2.485,37.900,2.220,📉 big fall -44% (20d),📉 downtrend,False,fast,,,,,
-2026-12-02,MSFT,61,471.765,33.000,1.820,,〰️ sideways,False,fast,,,,,
-2026-12-02,ADBE,49,221.390,38.100,1.540,,📉 downtrend,False,fast,,,,,
-2026-12-02,MBG.DE,45,38.195,39.700,1.520,,📉 downtrend,False,fast,,,,,
+2026-12-01,MBG.DE,54,38.400,40.900,2.080,,〰️ sideways,False,fast,-3.789,,-1.988,,-4.492
+2026-12-01,SDF.DE,50,12.200,37.300,1.820,,📉 downtrend,False,fast,0.492,,-1.988,,-0.082
+2026-12-02,SNEX,86,39.255,30.900,4.410,📉 big fall -30% (20d),〰️ sideways,False,fast,-3.503,,-1.910,,-8.037
+2026-12-02,SNDK,86,87.640,27.400,2.130,⚡ sharp fall -21% (5d),📉 downtrend,False,fast,6.595,,-1.910,,-1.860
+2026-12-02,BY6.F,79,6.649,30.400,2.090,📉 big fall -20% (20d),〰️ sideways,False,fast,-5.234,,-1.910,,-5.730
+2026-12-02,NOW,69,89.680,29.500,1.630,📉 big fall -18% (20d),📉 downtrend,False,fast,-6.356,,-1.910,,-7.449
+2026-12-02,RCAT,61,2.485,37.900,2.220,📉 big fall -44% (20d),📉 downtrend,False,fast,-13.078,,-1.910,,-17.907
+2026-12-02,MSFT,61,471.765,33.000,1.820,,〰️ sideways,False,fast,-2.941,,-1.910,,-5.434
+2026-12-02,ADBE,49,221.390,38.100,1.540,,📉 downtrend,False,fast,-6.003,,-1.910,,-6.658
+2026-12-02,MBG.DE,45,38.195,39.700,1.520,,📉 downtrend,False,fast,-3.626,,-1.910,,-3.980
 2026-12-03,SNEX,87,39.050,30.300,4.630,📉 big fall -31% (20d),〰️ sideways,False,fast,,,,,
-2026-12-03,BY6.F,80,6.601,29.800,2.280,📉 big fall -22% (20d),〰️ sideways,False,fast,,,,,
+2026-12-03,BY6.F,80,6.601,29.800,2.280,📉 big fall -22% (20d),〰️ sideways,False,fast,-2.075,,,,-5.045
 2026-12-03,MSFT,76,467.110,31.800,2.040,📉 big fall -16% (20d),〰️ sideways,False,fast,,,,,
 2026-12-03,COIN,68,97.380,30.200,1.880,📉 big fall -36% (20d),📉 downtrend,False,fast,,,,,
 2026-12-03,CRM,55,183.140,30.900,1.270,📉 big fall -19% (20d),📉 downtrend,False,fast,,,,,
 2026-12-03,ADBE,54,217.810,35.800,1.680,📉 big fall -12% (20d),📉 downtrend,False,fast,,,,,
 2026-12-03,NOW,53,87.740,27.900,0.890,📉 big fall -19% (20d),📉 downtrend,False,fast,,,,,
 2026-12-03,FICO,52,663.080,36.500,1.510,,📈 uptrend,False,fast,,,,,
-2026-12-03,VOW3.DE,52,64.600,41.500,2.030,,〰️ sideways,False,fast,,,,,
+2026-12-03,VOW3.DE,52,64.600,41.500,2.030,,〰️ sideways,False,fast,-1.950,,,,-2.786
 2026-12-03,UPST,46,16.860,34.700,1.420,📉 big fall -28% (20d),〰️ sideways,False,fast,,,,,
 2026-12-03,SNDK,46,101.120,34.600,1.330,📉 big fall -34% (20d),📉 downtrend,False,fast,,,,,
-2026-12-03,MBG.DE,46,37.235,34.500,1.460,📉 big fall -13% (20d),📉 downtrend,False,fast,,,,,
+2026-12-03,MBG.DE,46,37.235,34.500,1.460,📉 big fall -13% (20d),📉 downtrend,False,fast,-2.820,,,,-3.223
 2026-12-03,CRML,45,3.330,34.900,1.250,📉 big fall -48% (20d),〰️ sideways,False,fast,,,,,
 2026-12-03,BAC,45,47.490,34.900,1.080,,📉 downtrend,False,fast,,,,,
 2026-12-04,SNEX,94,37.120,27.700,4.670,📉 big fall -31% (20d),〰️ sideways,False,fast,,,,,
@@ -548,3 +548,18 @@ date,ticker,score,entry,rsi,room,fall,trend,earn_block,mode,r5,r10,spy5,spy10,fe
 2026-12-08,WFC,48,79.400,38.400,1.530,,📉 downtrend,False,fast,,,,,
 2026-12-08,RCAT,48,2.060,33.600,1.210,⚡ sharp fall -18% (5d),📉 downtrend,False,fast,,,,,
 2026-12-08,COIN,46,98.670,34.700,1.210,⚡ sharp fall -10% (5d),📉 downtrend,False,fast,,,,,
+2026-12-09,ADBE,73,208.100,33.000,2.980,📉 big fall -12% (20d),📉 downtrend,False,fast,,,,,
+2026-12-09,BAC,67,46.440,30.400,1.790,,📉 downtrend,False,fast,,,,,
+2026-12-09,MSFT,65,457.890,36.400,2.290,📉 big fall -14% (20d),〰️ sideways,False,fast,,,,,
+2026-12-09,UBER,65,61.570,31.300,1.900,📉 big fall -12% (20d),📉 downtrend,False,fast,,,,,
+2026-12-09,CRML,65,2.585,31.000,1.780,⚡ sharp fall -27% (5d),📉 downtrend,False,fast,,,,,
+2026-12-09,NOW,61,83.980,28.500,1.450,📉 big fall -16% (20d),📉 downtrend,False,fast,,,,,
+2026-12-09,FICO,61,643.170,32.700,1.960,📉 big fall -12% (20d),🔻 uptrend broke,False,fast,,,,,
+2026-12-09,BA,60,162.400,38.300,2.040,,📉 downtrend,False,fast,,,,,
+2026-12-09,NVDA,59,132.820,33.700,1.610,⚡ sharp fall -12% (5d),📉 downtrend,False,fast,,,,,
+2026-12-09,JPM,52,312.690,36.500,1.580,,📉 downtrend,False,fast,,,,,
+2026-12-09,CRM,51,174.770,28.800,0.050,⚡ sharp fall -9% (5d),📉 downtrend,False,fast,,,,,
+2026-12-09,TEAM,50,133.590,32.800,1.420,,📉 downtrend,False,fast,,,,,
+2026-12-10,MBG.DE,80,36.165,30.000,2.270,📉 big fall -11% (20d),📉 downtrend,False,fast,,,,,
+2026-12-10,BY6.F,60,6.464,33.400,2.000,📉 big fall -17% (20d),📉 downtrend,False,fast,,,,,
+2026-12-10,VOW3.DE,57,63.280,39.500,2.450,,📉 downtrend,False,fast,,,,,
